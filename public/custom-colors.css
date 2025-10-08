@@ -1,0 +1,50 @@
+/*
+  Custom Bootstrap color overrides for CRUDALMM
+  You can adjust these variables to change the color palette.
+*/
+:root {
+  --bs-primary: #6f42c1;   /* purple */
+  --bs-success: #20c997;   /* teal */
+  --bs-warning: #ffc107;   /* amber */
+  --bs-danger: #e83e8c;    /* pink */
+  --bs-light: #f8f9fa;     /* light gray */
+  --bs-dark: #343a40;      /* dark gray */
+}
+
+body {
+  background-color: #f3f0ff;
+}
+
+h2 {
+  color: var(--bs-primary);
+}
+
+.btn-primary {
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+}
+
+.btn-success {
+  background-color: var(--bs-success) !important;
+  border-color: var(--bs-success) !important;
+}
+
+.btn-warning {
+  background-color: var(--bs-warning) !important;
+  border-color: var(--bs-warning) !important;
+  color: #212529 !important;
+}
+
+.btn-danger {
+  background-color: var(--bs-danger) !important;
+  border-color: var(--bs-danger) !important;
+}
+
+.bg-light {
+  background-color: #f8f0fc !important;
+}
+
+.form-control:focus {
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 0.2rem rgba(111,66,193,.25);
+}

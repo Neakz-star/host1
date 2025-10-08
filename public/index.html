@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="custom-colors.css" rel="stylesheet">
+    <script src="app.js"></script>
+    <script src="validacion.js"></script>
+    <title>CRUDALMM</title>
+</head>
+<body>
+
+    <div class="container py-4">
+        <h2 class="mb-4">CRUD de Usuarios</h2>
+
+        <form action="/agregarUsuario" method="post" class="mb-3 p-3 border rounded bg-light">
+            <div class="mb-3">
+                <input type="text" name="nombre" id="nombre" class="form-control" placeholder="Nombre de Usuario" required>
+            </div>
+            <button type="submit" class="btn btn-success">Agregar Usuario</button>
+        </form>
+
+        <form action="/editarUsuario" method="post" class="mb-3 p-3 border rounded bg-light">
+            <div class="mb-3">
+                <input type="text" name="nombreActual" id="nombreActual" class="form-control" placeholder="Nombre actual del usuario" required>
+            </div>
+            <div class="mb-3">
+                <input type="text" name="nuevoNombre" id="nuevoNombre" class="form-control" placeholder="Nuevo nombre del usuario" required>
+            </div>
+            <button type="submit" class="btn btn-warning">Editar Usuario</button>
+        </form>
+
+        <form action="/borrarUsuarioPorNombre" method="post" class="mb-3 p-3 border rounded bg-light">
+            <div class="mb-3">
+                <input type="text" name="nombre" id="nombreBorrar" class="form-control" placeholder="Nombre de Usuario a borrar" required>
+            </div>
+            <button type="submit" class="btn btn-danger">Borrar por Nombre</button>
+        </form>
+        
+        <a class="btn btn-primary mb-3" id="btnObtenerUsuarios" href="/obtenerUsuario">Obtener Usuarios</a>
+    </div>
+
+</body>
+</html>
